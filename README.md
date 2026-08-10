@@ -38,9 +38,9 @@ The app is off to a solid start. The main setup is straightforward, and the core
 ***Pop-up Window Navigation:*** The pop-up windows currently rely on a text button that says "বন্ধ করুন" to close them, which feels a bit confusing and awkward to interact with. Replacing or supplementing this with a standard "X" (cross) icon in the top-right corner would make closing pop-ups feel much more intuitive and natural for phone users.
 
 
-
 https://github.com/user-attachments/assets/3eabf1fe-473f-4906-a96e-26742cc01f46
 
 
+***One-Tap Google / Gmail Login:*** Creating an account or logging in currently requires typing out credentials manually. For everyday users and farmers, typing emails an passwords on mobile screens can feel tedious and error-prone. Adding a "Sign in with Google" pop-up (OAuth login) would let users create an account or sign in with a single tap using the Gmail account already logged into their phone, skipping manual entry entirely and removing the need to remember passwords.
 
-
+<img width="1920" height="659" alt="Screenshot From 2026-08-10 11-07-28 (Edited)" src="https://github.com/user-attachments/assets/d71a53dc-95ed-4b21-af98-4229b4213bff" />
