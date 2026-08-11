@@ -1,10 +1,10 @@
 # App Review: AgritraceBD
 
-**Reviewer:** MD. Seemanto Mahmud John
+**Reviewer:** MD. Seemanto Mahmud John,MD. Rafiul Islam Fahim
 
 **Date:** August 6, 2026
 
-**Tested On:** OPPO A77s CPH2473/Android 14
+**Tested On:** OPPO A77s CPH2473/Android 14,Samsung Galaxy S24/Android 16
 
 **App Version:** 1.00
 ---
